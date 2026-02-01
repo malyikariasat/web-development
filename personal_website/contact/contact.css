@@ -1,0 +1,132 @@
+/* ===== GENERAL ===== */
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: #f8fcff;
+  color: #333;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #004aad;
+  color: white;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+.nav-left a {
+  color: white;
+  text-decoration: none;
+  margin-right: 25px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav-left a:hover {
+  text-decoration: underline;
+}
+
+/* ===== MAIN SECTION ===== */
+.contact-section {
+  width: 75%;
+  margin: 50px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.contact-text {
+  background-color: #eaf2fb;
+  padding: 25px 30px;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: justify;
+  width: 70%;               /* Reduced width */
+  margin: 0 auto;           /* Center align */
+}
+
+.contact-text h2 {
+  color: #004aad;
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.contact-text p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+/* ===== FORM ===== */
+.contact-form {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  width: 60%;               /* Reduced form box width */
+  margin: auto;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.contact-form label {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 8px;
+  color: #004aad;
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-family: "Georgia", serif;
+}
+
+.contact-form textarea {
+  resize: none;
+}
+
+.form-buttons {
+  text-align: center;
+}
+
+.form-buttons input[type="submit"],
+.form-buttons input[type="reset"] {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 5px;
+  transition: 0.3s;
+}
+
+.form-buttons input[type="submit"]:hover,
+.form-buttons input[type="reset"]:hover {
+  background-color: #00347a;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  background-color: #004aad;
+  color: white;
+  padding: 15px;
+  margin-top: 60px;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+}

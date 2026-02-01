@@ -1,0 +1,126 @@
+/* ===== GENERAL STYLING ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #fff8e7; /* soft light-yellow tone */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #004aad;
+  color: white;
+  text-align: center;
+  padding: 30px 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  font-size: 2.8em;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* ===== INTERNSHIP SECTION ===== */
+.internship {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 50px 10%;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.internship .text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.internship h2 {
+  color: #004aad;
+  font-size: 2em;
+  margin-bottom: 15px;
+}
+
+.internship p {
+  font-size: 1.1em;
+  text-align: justify;
+}
+
+.internship .certificate {
+  text-align: center;
+}
+
+.internship .certificate h3 {
+  color: #004aad;
+  font-size: 1.8em;
+  margin-bottom: 15px;
+}
+
+.internship .certificate img {
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  border-radius: 10px;
+  border: 3px solid #ccc;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ===== POSTS SECTION ===== */
+.posts {
+  text-align: center;
+  padding: 40px 10%;
+  background-color: #fdfdfd;
+}
+
+.posts h3 {
+  color: #004aad;
+  font-size: 1.8em;
+  margin-bottom: 25px;
+}
+
+.post-gallery {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.post img {
+  width: 320px;
+  height: auto;
+  border-radius: 10px;
+  border: 2px solid #ddd;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.post img:hover {
+  transform: scale(1.05);
+}
+
+.post p {
+  font-size: 1.1em;
+  margin-top: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #004aad;
+}
+
+footer a {
+  color: #fff;
+  font-size: 1.2em;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}

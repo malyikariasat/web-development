@@ -1,0 +1,133 @@
+/* ===== GENERAL ===== */
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  background-color: #f4f7fc;  /* light bluish-gray */
+  color: #2c2c2c;
+}
+
+/* ===== HEADER ===== */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1e3a8a; /* deep blue */
+  color: white;
+  padding: 20px 40px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+.logo h1 {
+  margin: 0;
+  font-family: "Times New Roman", serif;
+  font-size: 32px;
+  color: #e0eaff;
+}
+
+.logo p {
+  margin: 3px 0 0;
+  font-size: 16px;
+  color: #c7d2fe;
+}
+
+/* ===== NAVIGATION ===== */
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  margin-left: 25px;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background 0.3s;
+}
+
+.nav-links a:hover {
+  background-color: #3b82f6; /* bright sky blue hover */
+}
+
+/* ===== INTRODUCTION SECTION ===== */
+.intro {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 70px 20px;
+  background: linear-gradient(to right, #f4f7fc, #e0eaff);
+  text-align: center;
+}
+
+.intro-content {
+  max-width: 700px;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+.intro-content h2 {
+  font-size: 30px;
+  color: #1e3a8a;
+  margin-bottom: 15px;
+}
+
+.intro-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #333;
+}
+
+/* ===== EDUCATION SECTION ===== */
+.education {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #ffffff;
+  border-top: 3px solid #3b82f6;
+}
+.education table {
+  width: 85%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #f9fbff;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;  /* rounded corners */
+  overflow: hidden;      /*  keeps the inner borders inside rounded shape */
+}
+
+.education h2 {
+  font-size: 28px;
+  color: #1e3a8a;
+  margin-bottom: 25px;
+  text-decoration: underline;
+}
+
+.education table {
+  width: 85%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: #f9fbff;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.education th, .education td {
+  border: 1px solid #d0d7e2;
+  padding: 15px;
+  font-size: 17px;
+}
+
+.education th {
+  background-color: #3b82f6;
+  color: white;
+}
+
+.education tr:nth-child(even) {
+  background-color: #eef2ff;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  background-color: #1e3a8a;
+  color: #e0eaff;
+  padding: 15px;
+  font-size: 14px;
+  margin-top: 40px;
+}

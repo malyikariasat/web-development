@@ -1,0 +1,148 @@
+/* ===== GENERAL ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Cambria", "Georgia", serif;
+  background-color: #eaf0f8;   /* soft light blue-gray background */
+  color: #1f1f1f;
+  line-height: 2;
+}
+
+/* ===== HEADER ===== */
+header {
+  background-color: #004aad;
+  color: white;
+  padding: 25px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+header .logo h1 {
+  margin: 0;
+  font-size: 42px;
+  letter-spacing: 1px;
+}
+
+header .logo p {
+  margin: 5px 0 0;
+  font-size: 17px;
+  color: #d5e6ff;
+}
+
+/* ===== NAVIGATION ===== */
+.nav-links {
+  display: flex;
+  gap: 18px;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  background-color: #005ed6;
+  padding: 10px 22px;
+  border-radius: 6px;
+  font-size: 17px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.nav-links a:hover {
+  background-color: #003b8c;
+}
+
+/* ===== INTRO SECTION ===== */
+.intro {
+  background-color: #ffffff;
+  width: 85%;
+  margin: 60px auto;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 50px 60px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.intro h2 {
+  color: #004aad;
+  text-decoration: underline;
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.intro p {
+  font-size: 22px;               /* Increased font size */
+  text-align: justify;
+  margin: 0 auto;
+  max-width: 850px;
+  line-height: 2.1;
+}
+
+/* ===== HOBBY SECTION ===== */
+.hobby-section {
+  width: 85%;
+  background-color: #fdfefe;     /* very light background for sections */
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin: 50px auto;
+  padding: 50px 60px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.hobby-section h2 {
+  text-align: center;
+  color: #004aad;
+  text-decoration: underline;
+  font-size: 32px;
+  margin-bottom: 35px;
+}
+
+/* ===== HOBBY CONTENT ===== */
+.hobby-card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 35px;
+}
+
+.hobby-text {
+  flex: 1 1 460px;
+  font-size: 22px;              /* Larger paragraph font */
+  text-align: justify;
+  padding: 10px;
+}
+
+.hobby-text p {
+  margin-bottom: 22px;
+}
+
+/* ===== MEDIA BOX (Images + Videos) ===== */
+.media-box {
+  flex: 1 1 380px;
+  text-align: center;
+}
+
+.hobby-card img,
+.hobby-card video {
+  width: 75%;                   /* reduced image & video size */
+  max-width: 360px;
+  border-radius: 10px;
+  border: 2px solid #004aad;
+  margin-bottom: 15px;
+  display: inline-block;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #004aad;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 16px;
+  margin-top: 60px;
+  border-top: 4px solid #003b8c;
+  letter-spacing: 0.5px;
+}
