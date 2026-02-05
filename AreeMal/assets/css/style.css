@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #fff7f0;
+  text-align: center;
+}
+
+.container {
+  margin-top: 100px;
+}
+
+.role-box {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 50px;
+  flex-wrap: wrap;
+}
+
+.card {
+  display: block; /* ✅ MOST IMPORTANT LINE */
+  width: 260px;
+  padding: 30px;
+  border-radius: 15px;
+  text-decoration: none;
+  color: rgb(220, 105, 105);
+  font-size: 18px;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.customer {
+  background: #f4b400;
+}
+
+.admin {
+  background: #333;
+}
+
+.contact {
+  background: #25c1d3;
+}
+
+.about {
+  background: #8e44ad;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
